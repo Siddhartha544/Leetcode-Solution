@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0137-single-number-ii](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0605-can-place-flowers](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0605-can-place-flowers) |
 ## Two Pointers
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0131-palindrome-partitioning) |
 | [0168-excel-sheet-column-title](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0171-excel-sheet-column-number) |
+| [0179-largest-number](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0345-reverse-vowels-of-a-string) |
 ## Stack
 |  |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Bit Manipulation
 |  |
@@ -319,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0055-jump-game) |
+| [0179-largest-number](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0605-can-place-flowers](https://github.com/Siddhartha544/Leetcode-Solution/tree/master/0605-can-place-flowers) |
 ## Algorithm X
 |  |
